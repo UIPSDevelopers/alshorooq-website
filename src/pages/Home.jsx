@@ -12,7 +12,7 @@ const Home = () => {
         </p>
         <Link to="/booking">
           <button className="bg-white text-primary font-bold px-6 py-3 rounded-md hover:bg-gray-100 transition">
-            Get a Free Quote
+            Book now
           </button>
         </Link>
       </div>
